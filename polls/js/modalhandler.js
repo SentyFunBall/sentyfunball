@@ -5,7 +5,8 @@ document.addEventListener("DOMContentLoaded", function() {
     const span = document.getElementsByClassName("modal-close")[0];
 
     // Get all images that should be expandable (inside .result divs)
-    const images = document.querySelectorAll('.result img');
+    let images = document.querySelectorAll('.result img');
+    images = [...images, ...document.querySelectorAll('.twoxtwo img')];
 
     // Loop through all images and add the click event
     images.forEach(img => {

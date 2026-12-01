@@ -4,7 +4,7 @@
         --background: #545a64;
         --primary: #5dd5d1;
         --secondary: #c1cad7;
-        --end: rgb(35,35,65);
+        --end: rgb(35, 35, 65);
         --accent: #085e25;
     }
 }
@@ -15,7 +15,7 @@
         --background: rgb(35, 35, 45);
         --primary: #1eadc0;
         --secondary: rgb(105, 105, 105);
-        --end: rgb(35,35,65);
+        --end: rgb(35, 35, 65);
         --accent: #2db9ae;
     }
 }
@@ -36,28 +36,34 @@ h1 {
     color: var(--text);
     font-size: xx-large;
 }
+
 h2 {
     color: var(--text);
     font-size: x-large;
 }
+
 h3 {
     color: var(--text);
     font-size: auto;
 }
+
 p {
     color: var(--text);
     font-size: medium;
     user-select: text;
 }
+
 .code {
     background-color: rgba(50, 50, 50, 100);
-    color:#f3f3f3;
+    color: #f3f3f3;
     font-family: 'Courier New', Courier, monospace;
 }
+
 a {
-    color:var(--primary);
+    color: var(--primary);
     font-size: medium;
 }
+
 a:hover {
     color: var(--accent);
     font-size: medium;
@@ -118,6 +124,7 @@ img {
     width: 100vw;
     background-color: var(--end);
 }
+
 .footer p {
     position: relative;
     color: var(--text);
@@ -127,6 +134,7 @@ img {
 .header {
     background-color: var(--end);
 }
+
 .header img {
     width: 5%;
     min-width: 5vh;
@@ -143,11 +151,13 @@ ul {
     text-align: left;
     padding-left: 6vw;
 }
+
 li {
     list-style-position: inside;
     color: var(--text);
     margin-bottom: 1vh;
 }
+
 li p {
     display: inline;
     margin: 0;
@@ -159,6 +169,7 @@ li p {
     max-width: 200px;
     height: max-content;
 }
+
 button {
     background-color: var(--end);
     width: 10vw;
@@ -169,17 +180,21 @@ button {
     border: 2px solid white;
     cursor: pointer;
 }
+
 button:hover {
     background-color: darkslateblue;
     border: 2px solid cornflowerblue;
 }
+
 button:active {
     background-color: royalblue;
 }
+
 button h3 {
     margin: auto;
     font-size: medium;
 }
+
 button:active h3 {
     color: skyblue;
 }
@@ -193,22 +208,26 @@ button:active h3 {
     overflow-x: hidden;
     background-color: var(--end);
     position: relative;
-    top:-10vh;
+    top: -10vh;
     width: 30vw;
     min-width: 300px;
     z-index: 1000;
     color: var(--text);
 }
+
 .dropdown div {
     padding: 5px;
     cursor: pointer;
 }
+
 .dropdown div text {
     font-size: auto;
 }
+
 .dropdown div:hover {
     background-color: var(--secondary);
 }
+
 .hidden {
     display: none;
 }
@@ -236,6 +255,7 @@ button:active h3 {
     right: -35vw;
     top: -10vh;
 }
+
 .submitbutton:hover {
     background-color: darkslateblue;
     border: 2px solid cornflowerblue;
@@ -256,6 +276,7 @@ button:active h3 {
     font-size: medium;
     padding-left: 10px;
 }
+
 .searchbox:focus {
     outline: none;
     border: 2px solid cornflowerblue;
@@ -267,22 +288,26 @@ button:active h3 {
     transform: translateY(50px);
     transition: opacity 0.5s ease, transform 0.5s ease;
 }
+
 .result.border {
     background-color: rgba(200, 200, 200, 0.1);
     border-radius: 15px;
     margin-bottom: 1vh;
     min-width: 300px
 }
+
 .result.visible {
     opacity: 1;
     transform: translateY(0);
 }
+
 .result img {
     width: 40vw;
     height: auto;
     max-width: 100%;
     min-width: 250px;
 }
+
 .result.border img {
     width: 40vw;
     height: auto;
@@ -291,32 +316,37 @@ button:active h3 {
     margin-left: 5vw;
     margin-top: 1vh;
 }
-.result.border > p {
+
+.result.border>p {
     width: 40vw;
     margin-left: 5vw;
     min-width: 250px;
 }
+
 .result.border hr {
     width: 40vw;
     margin-left: 5vw;
     min-width: 250px;
 }
+
 .result.border h3 {
     width: 40vw;
     margin-left: 5vw;
     min-width: 250px;
 }
+
 .result.border h2 {
     width: 40vw;
     margin-left: 5vw;
     min-width: 250px;
 }
+
 .result.border h1 {
     width: 40vw;
     margin-left: 5vw;
     min-width: 250px;
 }
-  
+
 .results {
     display: none;
     overflow-y: hidden;
@@ -327,7 +357,7 @@ button:active h3 {
     bottom: 90%;
     width: 20vw;
     min-width: 300px;
-    left:40vw;
+    left: 40vw;
     height: auto;
     margin: auto;
     background-color: crimson;
@@ -336,6 +366,7 @@ button:active h3 {
     display: none;
     z-index: 9999;
 }
+
 .errbox p {
     margin-left: 10px;
 }
@@ -349,19 +380,19 @@ button:active h3 {
     width: 100%;
     height: 100%;
     overflow: auto;
-    background-color: rgba(0,0,0,0.7);
+    background-color: rgba(0, 0, 0, 0.7);
     justify-content: center;
     align-items: center;
 }
 
-.model-content {
+.modal-content {
     margin: auto;
     display: block;
-    max-width: 80%;
+    max-width: 90%;
     max-height: 90vh;
 }
 
-.model-close {
+.modal-close {
     position: absolute;
     top: 15px;
     right: 35px;
@@ -372,7 +403,20 @@ button:active h3 {
     cursor: pointer;
 }
 
-.model-close:hover, .model-close:focus {
+.modal-close:hover,
+.modal-close:focus {
     color: #bbb;
     cursor: pointer;
+}
+
+.twoxtwo {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1em;
+    height: 30%;
+}
+
+.twoxtwo img {
+    width: 100%;
+    height: auto;
 }
