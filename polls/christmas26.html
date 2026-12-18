@@ -307,7 +307,7 @@ header_in_content: true
     <section class="report-chapter chapter-blue">
         <article class="report-paper">
             <span class="paper-header">North Pole Archives</span>
-            <h2>THE LUA QUESTION</h2>
+            <h2>THE LUA QUESTION™</h2>
             <p>This was by far my favorite question. We <i>very</i> purposefully made it a short response question to force people to put down <i>something</i>. And boy oh boy did it work. As a refresher, here was the Lua code to find bugs in, a basic P controller:</p>
             <img src="../../assets/img/polls/christmas26/imgs/12.jpg" alt="An image representing the Lua code question.">
             <p>This Lua script had <i>two</i> bugs, not just one like the question's wording implied. One was a math error: the code had <span class="code">error = setpoint + actual</span> when it should have been <span class="code">error = setpoint - actual</span>. The other was a logic error: I defined a variable <span class="code">output = kp * error</span> which actually deletes the output table, making it impossible to use <span class="code">output.setNumber()</span>. The fix was to use any other name, such as <span class="code">result = kp * error</span>. You got a point for each error found, so up to two points possible. The corrected code would've looked something like this:</p>
