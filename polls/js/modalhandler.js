@@ -7,6 +7,7 @@ document.addEventListener("DOMContentLoaded", function() {
     // Get all images that should be expandable (inside .result divs)
     let images = document.querySelectorAll('.result img');
     images = [...images, ...document.querySelectorAll('.twoxtwo img')];
+    images = [...images, ...document.querySelectorAll('.report-paper img')];
 
     // Loop through all images and add the click event
     images.forEach(img => {

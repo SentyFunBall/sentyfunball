@@ -1,0 +1,262 @@
+---
+layout: default
+title: SW Naughty or Nice 2026
+style: ../../styles/style.css
+desc: View your personalized results for the 2026 Stormworks Naughty or Nice poll.
+fullTitle: Stormworks Naughty or Nice 2026
+pathFavicon: ../../assets/SFB-4.png
+pathIndex: ../../index
+---
+
+<link rel="stylesheet" href="../../styles/style.css">
+<link rel="stylesheet" href="../../styles/christmas.css">
+{% include christmas26-effects.html %}
+<div class="pageNoBG">
+    <div class="buttonBox">
+        <button onClick="userRedirect('../christmas26')">
+            <h3>Back to Results</h3>
+        </button>
+    </div>
+    <div class="recap">
+        <div class="centered">
+            <h1>Let's take a look at your personalized results</h1>
+            <h2>We've loaded all your data in. After crunching some numbers and checking the list twice, we've
+                determined if you're naughty or nice, and given you a present to match you perfectly.</h2>
+            <h3>Ready to see what you've got?</h3>
+        </div>
+    </div>
+    <div class="selection">
+        <h3>Enter the username you submitted on the quiz:</h3>
+        <div class="holder">
+            <input type="text" class="searchbox" id="searchbox" placeholder="Search names..." autocomplete="off">
+            <div class="submitbutton" id="submitbutton">
+                <h3>Submit</h3>
+            </div>
+        </div>
+        <div class="dropdown" id="namelist"></div>
+    </div>
+    <div class="errbox" id="errbox">
+        <p id="errmsg">User not found</p>
+    </div>
+    <br>
+    <br>
+    <br>
+    <div class="results" id="results">
+        <!-- The general report section matches the "TOTAL REPORTS" section on christmas26.html. -->
+        <article class="report-paper">
+            <span class="paper-header">Overall naughtiness</span>
+            <h1>Ah, <span id="username"></span>. A classic, indeed.</h1>
+            <!-- NAUGHTY OR NICE -->
+            <h2 class="notbold">After seconds of careful deliberation from the Elves and Benedict Cumberbatch, they were marked <span id="result0" data-question="23"></span>. Great job.</h2>
+            <p>Why? Benedict said, "<span data-random="2"></span>"</p>
+
+            <span class="report-stamp">DID YOU EVEN TRY?</span>
+        </article>
+        <article class="report-paper">
+            <span class="paper-header">Hour count</span>
+            <h1>Hour count: time well spent?</h1>
+            <!-- How many hours do you have? -->
+            <h2 class="notbold">Hours: <span id="result1" data-question="4"></span>.</h2>
+            <p>Truly a horrifying number. Personally, I would never spend that many hours on Stormworks. In fact, I actually managed to reduce my hours this year.</p>
+            <p><span data-random="4"></span></p>
+            <p>Correct answers were between 1000 and 8000 hours.</p>
+            <span class="report-stamp">PLEASE TOUCH SNOW</span>
+        </article>
+        <article class="report-paper">
+            <span class="paper-header">Good eating</span>
+            <h1>Good eating</h1>
+            <!-- What's your favorite food? (This will help determine if you're naughty or nice) -->
+            <h2 class="notbold">Their favorite food is <span id="result2" data-question="6"></span>.</h2>
+            <p>This was effectively a free point for the respondent.</p>
+            <span class="report-stamp">DELICIOUS</span>
+        </article>
+
+        <!-- The Stormworks Quiz section matches the quiz reports on christmas26.html. -->
+        <h2 style="width: 100%; text-align: center;">The Stormworks Quiz</h2>
+        <article class="report-paper">
+            <span class="paper-header">How much do you trust public Stormworks servers?</span>
+            <h1>Malware report</h1>
+            <!-- After the recent multiplayer malware incident, how much do you trust public Stormworks servers? -->
+            <h2 class="notbold">They rated public-server trust as <span id="result4" data-question="7"></span>.</h2>
+            <p>Pretty sure the devs would say about the same. For those who don't know, on November 16th, it was discovered that joining certain bad servers could infect your PC with a virus. Fortunately, the servers are gone and the devs did fix that specific issue.</p>
+            <p>This was a free point unless the Elves didn't like the person.</p>
+            <span class="report-stamp">TRUST ISSUES</span>
+        </article>
+        <article class="report-paper">
+            <span class="paper-header">How many times did you hear "Stormworks is abandoned/dead!" this year?</span>
+            <h1>Is he dead?</h1>
+            <!-- How many times did you hear "Stormworks is abandoned/dead!" this year? -->
+            <h2 class="notbold">Well, this person claims to have heard that Stormworks died <span id="result5" data-question="8"></span> this year.</h2>
+            <p>Complain when it's "abandoned," complain when it's updated. It's a tough crowd to please. <span data-random="8"></span></p>
+            <p>Correct answers were "a little bit," "a lot," and "way too much."</p>
+            <span class="report-stamp">THIS IS A REFERENCE</span>
+        </article>
+        <article class="report-paper">
+            <span class="paper-header">Should the devs rewrite the game in Rust?</span>
+            <h1>Rewrite in Rust?</h1>
+            <!-- Should the devs rewrite the game in Rust (programming language)? -->
+            <h2 class="notbold">Should the devs rewrite their game in Rust? Elf #2 says that this person said <span id="result6" data-question="9"></span>.</h2>
+            <p>Make no mistake, Rust is a good language. Discord recently rewrote their entire app in it, and it's buttery smooth. It's also garnered an unfortunate reputation for being the language of AI.</p>
+            <p>Correct answers were "no" and "make no mistakes."</p>
+            <span class="report-stamp">RUSTY</span>
+        </article>
+        <article class="report-paper">
+            <span class="paper-header">Do you also own Anymaker?</span>
+            <h1>Anymaker</h1>
+            <!-- Do you also own Anymaker? -->
+            <h2 class="notbold">Anymaker. Some own it. Most don't. This person? <span id="result7" data-question="10"></span>.</h2>
+            <p>Anymaker is the new game from Geometa this year. Unfortunately, it made quite a poor impression among us. <span data-random="10"></span></p>
+            <p>Correct answers were "no" and "what."</p>
+            <span class="report-stamp">NOT STORMWORKS 2</span>
+        </article>
+        <article class="report-paper">
+            <span class="paper-header">When building a vehicle, which techniques do you use?</span>
+            <h1>How to build a vehicle</h1>
+            <!-- When building a vehicle, which of these techniques do you use? (Select all that apply) -->
+            <h2 class="notbold">Several techniques are used by this person: <span id="result8" data-question="11"></span>.</h2>
+            <p>None are wrong. Except stealing from the workshop. That's wrong. Learn, dammit.</p>
+            <span class="report-stamp">SWQOLSUITE ISN'T CHEATING</span>
+        </article>
+        <article class="report-paper">
+            <span class="paper-header">Favorite update(s) this year?</span>
+            <h1>Best updates</h1>
+            <!-- Favorite update(s) this year? -->
+            <h2 class="notbold">This person liked: <span id="result9" data-question="12"></span>.</h2>
+            <p>These updates stood out to them this year. <span data-random="12"></span></p>
+            <span class="report-stamp">NOT A LOT TO GO BY</span>
+        </article>
+        <article class="report-paper">
+            <span class="paper-header">Which is NOT a form of proportional navigation for a missile?</span>
+            <h1>Missile toes</h1>
+            <!-- Which is NOT a form of proportional navigation for a missile? -->
+            <h2 class="notbold">They chose <span id="result10" data-question="13"></span>.</h2>
+            <p>At the end of the day, missiles are complicated. For no good reason, there are dozens of guidance methods (ways to point them).</p>
+            <p>The correct answer was Real Proportional Navigation. Believe it or not, Real PN isn't real.</p>
+            <span class="report-stamp">I PREFER PP ANYWAY</span>
+        </article>
+        <article class="report-paper">
+            <span class="paper-header">Find the bug in this Lua script</span>
+            <h1>The Lua Question™</h1>
+            <!-- Find the bug in this Lua script and provide corrected code -->
+            <h2 class="notbold">They answered: <span id="result11" data-question="14"></span>.</h2>
+            <p>This was such a great question. Many don't know Lua. This person included. <span data-random="14"></span></p>
+            <p>1 point was given for pointing out the math error (should be <span class="code">setpoint - actual</span>, not <span class="code">actual + setpoint</span>).</p>
+            <span class="report-stamp">SPLENDID</span>
+        </article>
+        <article class="report-paper">
+            <span class="paper-header">What would you tell someone asking if Stormworks is worth buying?</span>
+            <h1>Introductions</h1>
+            <!-- Someone on the Reddit/Discord asks if Stormworks is worth buying. What do you tell them? -->
+            <h2 class="notbold">They said <span id="result12" data-question="15"></span>.</h2>
+            <p>We watched their online activity too. Strong opinions for sure. <span data-random="15"></span></p>
+            <span class="report-stamp">THE GOOD ENDING</span>
+        </article>
+        <article class="report-paper">
+            <span class="paper-header">DO YOU KNOW WHAT KIND OF TRAIN THIS IS????</span>
+            <h1>Why, to the North Pole, of course</h1>
+            <!-- DO YOU KNOW WHAT KIND OF TRAIN THIS IS???? -->
+            <h2 class="notbold">They identified it as <span id="result13" data-question="16"></span>.</h2>
+            <p>WE GOT A LIVE ONE! This question was intended to catch train nerds.</p>
+            <p>The correct answer was Polar Express.</p>
+            <span class="report-stamp">THIS IS THE POLAR EXPRESS</span>
+        </article>
+
+        <!-- The Letter to Santy section matches christmas26.html. -->
+        <h2 style="width: 100%; text-align: center;">Letter to Santy</h2>
+        <article class="report-paper">
+            <span class="paper-header">If you could say one thing to the devs, what would you say?</span>
+            <h1>Talk to Deltars</h1>
+            <!-- If you could say one thing directly to Deltars, the lead dev, what would you say? -->
+            <h2 class="notbold">They would tell Deltars: <span id="result14" data-question="17"></span>.</h2>
+            <p><span data-random="17"></span></p>
+            <p>We gave a point for good or funny responses, and didn't for anyone who was neutral or mean. Which was a lot.</p>
+            <span class="report-stamp">I CRY EVERYTIME</span>
+        </article>
+        <article class="report-paper">
+            <span class="paper-header">What feature would you remove?</span>
+            <h1>Worst features</h1>
+            <!-- What Stormworks feature would you remove permanently? -->
+            <h2 class="notbold">They would remove <span id="result15" data-question="18"></span>.</h2>
+            <p>Stormworks has a lot of features. Some have complained, even the devs, that the game has gotten bloated and outgrown its foundation. So we should remove some, eh? <span data-random="18"></span></p>
+            <p>Once again, correct answers were good or funny. Most got this wrong.</p>
+            <span class="report-stamp">COULD BE BETTER</span>
+        </article>
+        <article class="report-paper">
+            <span class="paper-header">Which vehicles grind your gears?</span>
+            <h1>Grind your gears</h1>
+            <!-- What type of vehicles really just grind your gears? -->
+            <h2 class="notbold">These vehicles are the bane of this person's existence: <span id="result16" data-question="19"></span>.</h2>
+            <p>While not everyone might browse the workshop (upo), everyone has those vehicles they really like and those they really dislike.</p>
+            <p>Correct answers were subjective. Mostly anything except cars, trains, and submarines was given a point.</p>
+            <span class="report-stamp">SOME ARE BETTER THAN OTHERS</span>
+        </article>
+        <article class="report-paper">
+            <span class="paper-header">Were you a good Stormworker this year?</span>
+            <h1>Self-assessment</h1>
+            <!-- Were you a good Stormworker this year? -->
+            <h2 class="notbold">So. The ultimate test. Self-reflection. When asked by a mall Santy if they were good this year, they said <span id="result17" data-question="20"></span>.</h2>
+            <p>Whether they were good or not, the elves have taken note and will adjust their gift-giving accordingly.</p>
+            <p>The correct answer was yes.</p>
+            <span class="report-stamp">SUBJECT TO ELF APPROVAL</span>
+        </article>
+        <article class="report-paper">
+            <span class="paper-header">What would you like for Christmas this year?</span>
+            <h1>Christmas wishlist</h1>
+            <!-- What would you like for Senmas this year? -->
+            <h2 class="notbold">The mall Santy reported back to us saying they wanted "<span id="result18" data-question="21"></span>."</h2>
+            <p><span data-random="21"></span></p>
+            <span class="report-stamp">SUBJECT TO ELF APPROVAL</span>
+        </article>
+        <article class="report-paper">
+            <span class="paper-header">Santy's Turn</span>
+            <h1>Santy's Remark</h1>
+            <p>Santy and the Elves have reviewed this person's response, and after careful consideration with the Flock cameras, he has formed an opinion.</p>
+            <button type="button" class="remark-reveal" id="remark-reveal" aria-controls="santy-remark">
+                <h3>Reveal remark</h3>
+            </button>
+            <h2 class="notbold" id="santy-remark" hidden>Santy says: <b><span id="overview-gift" data-question="26"></span></b>.</h2>
+        </article>
+        <div class="result">
+            <h1>Overview</h1>
+            <h2 class="notbold">All in all, we decided to mark them as <span id="overview-naughty" data-question="23"></span> this year, with
+                a quiz score of <span id="overview-score"></span>.</h2>
+        </div>
+        <div class="result">
+            <h1>Present</h1>
+            <h2 class="notbold">Right! I almost forgot about the presents! <span data-random="22"></span>
+                We've grandly decided that their gift this year is a <b><span id="present-gift" data-question="24"></span></b>.
+                Congratulations, and Ho Ho Ho or something. I'm gonna go get drunk on eggnog now.</h2>
+        </div>
+        <div class="result" style="float:left; margin-left: 5vw;">
+            <div class="buttonBox" style="float: left; margin-right: 5vw; margin-bottom: 5vw;">
+                <button onclick="downloadPdf()">
+                    <h3>Download Responses</h3>
+                </button>
+            </div>
+            <div class="buttonBox" style="float: left; margin-right: 5vw; margin-bottom: 5vw;">
+                <button onclick="downloadCert()">
+                    <h3>Download Certificate</h3>
+                </button>
+            </div>
+            <div class="buttonBox" style="float: left;">
+                <button onclick="downloadGift()">
+                    <h3>Download Present</h3>
+                </button>
+            </div>
+        </div>
+        <div class="result" style="width:80%;position: relative; top:-5vw;">
+            <p><i>Present goes in <span class="code">%appdata%/Stormworks/data/vehicles</span> (press <span class="code">win + r</span> and put in that address).</i></p>
+            <p><i>For macOS: <span class="code">~/Library/Application Support/Stormworks/data/vehicles</span></i></p>
+        </div>
+    </div>
+</div>
+
+<div id="imageModal" class="modal">
+    <span class="modal-close">&times;</span>
+    <img class="modal-content" id="modalImage">
+</div>
+
+</div>
+<script src="./../../polls/js/buttonhandler.js"></script>
+<script src="./../../polls/js/modalhandler.js"></script>
+<script src="./../../polls/js/christmas26.js"></script>

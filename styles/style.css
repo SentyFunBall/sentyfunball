@@ -133,6 +133,7 @@ img {
 
 .header {
     background-color: var(--end);
+    z-index: 4;
 }
 
 .header img {
@@ -179,6 +180,7 @@ button {
     border-radius: 10px;
     border: 2px solid white;
     cursor: pointer;
+    overflow: hidden;
 }
 
 button:hover {
@@ -196,6 +198,15 @@ button h3 {
 }
 
 button:active h3 {
+    color: skyblue;
+}
+
+button h2 {
+    margin: auto;
+    font-size: medium;
+}
+
+button:active h2 {
     color: skyblue;
 }
 
@@ -283,7 +294,8 @@ button:active h3 {
 }
 
 
-.result {
+.result,
+.results .report-paper {
     opacity: 0;
     transform: translateY(50px);
     transition: opacity 0.5s ease, transform 0.5s ease;
@@ -296,7 +308,8 @@ button:active h3 {
     min-width: 300px
 }
 
-.result.visible {
+.result.visible,
+.results .report-paper.visible {
     opacity: 1;
     transform: translateY(0);
 }

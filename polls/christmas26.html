@@ -6,48 +6,561 @@ desc: The case files for the 2026 Stormworks Naughty or Nice poll have leaked, r
 fullTitle: Stormworks Naughty or Nice 2026
 pathFavicon: ../../assets/SFB-4.png
 pathIndex: ../../index
+header_in_content: true
 ---
 
 <link rel="stylesheet" href="../../styles/style.css">
 <link rel="stylesheet" href="../../styles/christmas.css">
 
-<div class="pageNoBG" style="text-align: center;">
-    <div class="snow" aria-hidden="true">
-        <span style="--x: 5%; --delay: -2s">❄</span>
-        <span style="--x: 18%; --delay: -0s">❄</span>
-        <span style="--x: 32%; --delay: -1s">❄</span>
-        <span style="--x: 48%; --delay: -8s">❄</span>
-        <span style="--x: 63%; --delay: -4s">❄</span>
-        <span style="--x: 78%; --delay: -7s">❄</span>
-        <span style="--x: 85%; --delay: -3s">❄</span>
-        <span style="--x: 90%; --delay: -9s">❄</span>
-        <span style="--x: 12%; --delay: -6s">❄</span>
-        <span style="--x: 26%; --delay: -5s">❄</span>
-    </div>
+<div class="christmas-intro">
+    <img class="christmas-intro-image" src="../../assets/img/polls/christmas26/bg 2.png" alt="">
+    {% include header.html %}
+    <div class="pageNoBG" style="text-align: center;">
+        {% include christmas26-effects.html %}
 
-    <div class="lights" aria-hidden="true">
-        <svg viewBox="0 0 400 50" preserveAspectRatio="none">
-            <path d="M 0 1 Q 50 51 100 1 Q 150 51 200 1 Q 250 51 300 1 Q 350 51 400 1" />
-        </svg>
-        <span></span><span></span><span></span><span></span>
-        <span></span><span></span><span></span><span></span>
-        <span></span><span></span><span></span><span></span>
-    </div>
+        <h1>Stormworks Naughty or Nice 2026: Holt Town Drift</h1>
+        <h2>Case reports LEAKED</h2>
+        <h3>And so did Stormworks 2 but that's not important</h3>
 
-    <h1>Stormworks Naughty or Nice 2026: Holt Town Drift</h1>
-    <h2>Case reports leaking soon</h2>
-    <p>We Make No Mistakes.</p>
-    <br>
-    <br>
-    <div id="countdown">
-    </div>
-    <p>December 18, 2026, 12:00 PM PT </p>
-    <a href="https://docs.google.com/forms/d/1hbLWZJ8V4-gQZDsig0H7msw-GL7Xx-aTMkA8QL127Ic/viewform" target="_blank">
-        <h2 style="color: #7591ec;">Are you Naughty or Nice?</h2>
-    </a>
-    <script src="../js/countdown.js"></script>
+        <section class="conversation" aria-labelledby="conversation-title">
+            <h2 id="conversation-title">Messages from the North Pole</h2>
+            <p class="conversation-hint">Scroll to read the conversation</p>
+            <div class="conversation-messages" role="region" aria-label="Conversation between Santy and Elf" tabindex="0">
+                <div class="message message-santy">
+                    <div class="message-bubble">
+                        <span>Santy</span>
+                        <p>Elf #412, did you put the case files on my desk like I asked?</p>
+                        <time>11:42 PM</time>
+                    </div>
+                </div>
+                <div class="message message-elf">
+                    <div class="message-bubble">
+                        <span>Elf</span>
+                        <p>you asked 421 that, not me. they're on the truck</p>
+                        <time>11:42 PM</time>
+                    </div>
+                </div>
+                <div class="message message-santy">
+                    <div class="message-bubble">
+                        <span>Santy</span>
+                        <p>The truck you were drifting around Holt Town?</p>
+                        <time>11:43 PM</time>
+                    </div>
+                </div>
+                <div class="message message-elf">
+                    <div class="message-bubble">
+                        <span>Elf</span>
+                        <p>yeah. i hit a snow drift or two, it'll buff out tho</p>
+                        <time>11:43 PM</time>
+                    </div>
+                </div>
+                <div class="message message-santy">
+                    <div class="message-bubble">
+                        <span>Santy</span>
+                        <p>Seriously? You hit a snow drift with the truck? Are the case files okay?</p>
+                        <time>11:44 PM</time>
+                    </div>
+                </div>
+                <div class="message message-elf">
+                    <div class="message-bubble">
+                        <span>Elf</span>
+                        <p>uhhh... maybe? hypothetically, they could have been completely spread across holt</p>
+                        <time>11:46 PM</time>
+                    </div>
+                </div>
+                <div class="message message-santy">
+                    <div class="message-bubble">
+                        <span>Santy</span>
+                        <p>You are NOT distributing presents this year you bowling ball of an elf!</p>
+                        <time>11:46 PM</time>
+                    </div>
+                </div>
+                <div class="message message-elf">
+                    <div class="message-bubble">
+                        <span>Elf</span>
+                        <p>my bad big s</p>
+                        <time>11:47 PM</time>
+                    </div>
+                </div>
+            </div>
+        </section>
 
+        <div class="centered">
+            <h2>Take a look at your results</h2>
+            <div class="buttonBox">
+                <button onclick="userRedirect('../c26personalized')">
+                    <h2>Let's go</h2>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="pageNoBG" style="min-height: fit-content;">
+    <div style="text-align: center;">
+        <h1>Year 3 of this silly adventure</h1>
+    </div>
+    <p>Once is happenstance, twice is a coincidence, but thrice is a pattern. This has now become a pattern, a tradition. It's the third year of doing this Naughty or Nice poll to determine if Stormworks players are Naughty or Nice. And this was the most anticipated one yet: people were asking us to do this before even American Thanksgiving in late November. Like, chill, it's not even December yet.</p>
+    <p>This year we decided to take an even less biased standpoint than in our last two years. We aimed to quiz game knowledge more than community knowledge. Not everyone is in the official Discord, Subworks, or the Reddit, so having questions on these leads to failure. We still wanted to be satirical, of course, but it's getting harder to do in an increasingly absurd world. We wanted to play more on the absurdity of the game's events and of using a computer in general this year.</p>
+    <p>We brought back the classic tradition questions like the hour count and favorite food ones, while poking fun at specific vehicle and player archetypes this year as well (but not calling out anyone in particular (mostly)).</p>
+    <p>Our grading process was the same as always. The poll was in Google Forms, and we graded there and made notes in Google Sheets once again. The two elves and I (that's right, we've gone up in the world from just one elf) all graded, made presents, and laughed at the truly ridiculous responses we received.</p>
+    <p>This year's poll had the widest range of characters we've seen yet. Everyone from seasoned veterans and YouTubers to Trapdoor, newcomers, and even non-Stormworks players participated in the poll. We want to thank everyone kindly for taking the time this holiday season to partake in our yearly joke, especially those who actually answered the questions instead of just swearing at me. Either way, we wouldn't do these things without your participation; you make them fun and worthwhile for us.</p>
+    <p>Overall, we had 166 responses, and with 8 manually graded questions, that means we manually graded 1,328 individual answers. Please, respect your teachers. This shit is hard.</p>
+    <p>- Santy and the elves</p>
+</div>
+
+<div class="pageNoBG testimonial-page" style="text-align: center;">
+    <section class="testimonial-carousel">
+        <h2 id="testimonials-title">Testimonials</h2>
+        <p class="testimonial-intro">Fans of the Naughty or Nice poll have this to say about getting quized annually</p>
+        <div class="testimonial-slides">
+            <figure class="testimonial-slide">
+                <blockquote>
+                    <p>“Genuinely my favorite Stormworks event every year, submitted mine and forwarded to a bunch of friends!”</p>
+                </blockquote>
+                <figcaption>- Echoless</figcaption>
+            </figure>
+            <figure class="testimonial-slide" hidden>
+                <blockquote>
+                    <p>“the best part of the community, 100%”</p>
+                </blockquote>
+                <figcaption>- Pesky</figcaption>
+            </figure>
+            <figure class="testimonial-slide" hidden>
+                <blockquote>
+                    <p>“Kill yourself Senty”</p>
+                </blockquote>
+                <figcaption>- A passionate Stormworks player</figcaption>
+            </figure>
+            <figure class="testimonial-slide" hidden>
+                <blockquote>
+                    <p>“I actually laughed out loud reading these questions”</p>
+                </blockquote>
+                <figcaption>- Merkava</figcaption>
+            </figure>
+            <figure class="testimonial-slide" hidden>
+                <blockquote>
+                    <p>“tf is this”</p>
+                </blockquote>
+                <figcaption>- Aqua</figcaption>
+            </figure>
+            <figure class="testimonial-slide" hidden>
+                <blockquote>
+                    <p>“Cool idea, I filled it out!”</p>
+                </blockquote>
+                <figcaption>- u/Background-Set4610</figcaption>
+            </figure>
+            <figure class="testimonial-slide" hidden>
+                <blockquote>
+                    <p>“Your questions are fucking dumb”</p>
+                </blockquote>
+                <figcaption>- TLP Tater</figcaption>
+            </figure>
+        </div>
+        <div class="testimonial-controls">
+            <button class="testimonial-previous" type="button">
+                <p style="position: relative; bottom: 15%">←</p>
+            </button>
+            <span class="testimonial-count">
+                <p>1 / 7</p>
+            </span>
+            <button class="testimonial-next" type="button">
+                <p style="position: relative; bottom: 15%">→</p>
+            </button>
+        </div>
+    </section>
+</div>
+
+<!--
+    QUIZ QUESTIONS
+-->
+<div class="report-chapters">
+    <section class="report-chapter chapter-brown">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>TOTAL REPORTS</h2>
+            <p>166 people responded to this year's Naughty or Nice poll, 46 more than last year. We did do some heavy advertising this time around; I blame that. The curve is, of course, a normal distribution, for reasons of statistical consistency. The Nice threshold was 13 points; anything below that was considered Naughty. Most people passed, with 102 Nice to 64 Naughty. Notably, nobody got the maximum score of 19. I wonder why. Almost like this quiz was hard this year. (Take a shot every time "this year" is mentioned.)</p>
+            <img src="../../assets/img/polls/christmas26/imgs/1.jpg" alt="A graph showing an average score of 13.16/19 points, a median score of 13/19 points, and a range of 6 to 18 points. The distribution follows a normal curve.">
+            <span class="report-stamp">VERY NICE</span>
+        </article>
+    </section>
+    <section class="report-chapter chapter-green">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>OVERALL NAUGHTINESS</h2>
+            <p>Every year we ask a question or two that ends up having a horrific failure rate. This time, it was a missile question.</p>
+            <img src="../../assets/img/polls/christmas26/imgs/2.jpg" alt="An image showing that the most frequently missed question was the Which is NOT a form of proportional navigation? question.">
+            <p>Asking "Which is NOT a form of proportional navigation?" WAS a good idea, until I added the "Whatever my workshop creation uses" option.</p>
+            <img src="../../assets/img/polls/christmas26/imgs/3.jpg" alt="An image showing the distribution of answers for the missile question.">
+            <p>Because fucking everyone voted for the "Whatever my workshop creation uses" option. Y'know, proud of the 59 people who actually got the question right. Man.</p>
+            <span class="report-stamp">WHAT IS PN ANYWAY</span>
+        </article>
+    </section>
+    <section class="report-chapter chapter-red">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>HOUR COUNT</h2>
+            <p>This is a traditional question and HOW DOES THIS BECOME A BELL CURVE TOO??</p>
+            <img src="../../assets/img/polls/christmas26/imgs/4.jpg" alt="An image showing the distribution of reported hour counts, forming a bell curve.">
+            <p>Quiz be damned, it's just a stats class now. Steam says Stormworks has an average playtime of like 75 hours, but this says otherwise. Wait, I'm being told there are biases in the quiz. Moving on.</p>
+            <span class="report-stamp">WAY TOO MANY</span>
+        </article>
+    </section>
+    <section class="report-chapter chapter-blue">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>GOOD EATING</h2>
+            <p>This is another traditional question we ask because who doesn't like food? Every year I learn of so many new and interesting foods people enjoy. It's, for me at least, the highlight of this entire event.</p>
+            <p>A worldwide audience brings worldwide foods. The most popular cuisine is Italian with 28 (17%) votes. The most popular single dish is Sushi with 15 (9%) votes. Cheese is a personality trait with 17 (10%) votes. The Shitpost Department is well-represented with incredible michelin star dishes such as "Thermal paste", "Uranium", "Fentanyl", and "Kitty." Some of my favorites this year include:</p>
+            <ul>
+                <li>
+                    <p>Salmon W/Miso and Bok Choy</p>
+                </li>
+                <li>
+                    <p>Poutine (I am only French in blood don't kill me)</p>
+                </li>
+                <li>
+                    <p>homemade noodles overloaded with butter and parmesan (basic as hell but they slap)</p>
+                </li>
+                <li>
+                    <p>Thighs capable of crushing my skull</p>
+                </li>
+                <li>
+                    <p>Nerf mega XL dart cereal</p>
+                </li>
+                <li>
+                    <p>Čevapčiči</p>
+                </li>
+                <li>
+                    <p>Focaccia</p>
+                </li>
+            </ul>
+            <span class="report-stamp">DELICIOUS</span>
+        </article>
+    </section>
+    <h2 style="width: 100%; text-align: center;">The Stormworks Quiz</h2>
+    <section class="report-chapter chapter-brown">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>MALWARE REPORT</h2>
+            <p>On November 16, Stormworks suffered a pretty big attack involving bad actors impersonating popular servers. These servers could download malware to users' PCs the moment they joined. In normal Stormworks fashion, it was treated as the end of times because the devs apparently haven't fixed a bug in their lives?</p>
+            <p>The devs fixed it extremely quickly within just a few hours, but it definitely left a sour taste in the community's mouth. This question was a free point, as I quickly figured out there was no right or wrong answer to this.</p>
+            <img src="../../assets/img/polls/christmas26/imgs/5.jpg" alt="A graph showing that most users have below-average trust in Stormworks servers now">
+            <span class="report-stamp">TRUST ISSUES</span>
+        </article>
+    </section>
+    <section class="report-chapter chapter-green">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>IS HE DEAD?</h2>
+            <p>This year did objectively have the fewest updates in the game's history, with just 10 minor updates and 5 published hotfixes. Along with Anymaker releasing into Steam Early Access, it led many to question whether Stormworks was effectively dead. I'm pretty sure the 28 people who said they hadn't heard anyone say the game is dead were simply not paying attention.</p>
+            <img src="../../assets/img/polls/christmas26/imgs/6.jpg" alt="A bar graph showing that most people have heard people complaining about the death of Stormworks a lot this year.">
+            <span class="report-stamp">THIS IS A REFERENCE</span>
+        </article>
+    </section>
+    <section class="report-chapter chapter-red">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>REWRITE IN RUST</h2>
+            <p>Throughout 2026, a trend emerged of AI rewriting various apps in Rust, a programming language known for its exceptional safety and performance features. Stormworks has not been a victim of this (yet), but the discussion exists. So I asked about it.</p>
+            <p>As is typical with programming questions, most don't even know what Rust is. Unfortunately, rewriting the game in another language wouldn't magically solve all its issues. 92 people (55%) got this question correct, saying no or make no mistakes.</p>
+            <img src="../../assets/img/polls/christmas26/imgs/7.jpg" alt="An image representing the rewrite in Rust discussion.">
+            <span class="report-stamp">RUSTY</span>
+        </article>
+    </section>
+    <section class="report-chapter chapter-blue">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>ANYMAKER</h2>
+            <p>Anymaker released in September. It's the new vehicle-building game from the Stormworks developers, and people are very disappointed that it's not Stormworks 2: Electric Boogaloo. As a result, we asked about it. By and large, players do not own Anymaker and don't plan to immediately.</p>
+            <img src="../../assets/img/polls/christmas26/imgs/8.jpg" alt="Most players got this right">
+            <span class="report-stamp">NOT STORMWORKS 2</span>
+        </article>
+    </section>
+    <section class="report-chapter chapter-brown">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>HOW TO BUILD A VEHICLE</h2>
+            <p>Building a vehicle in Stormworks is a complex task, and there's no incorrect way to do it. Unless you steal from the workshop. That is wrong. This question was aimed at a specific few people. This actually had some interesting results. Anyone who didn't mark "steal shit from the workshop" was marked correct.</p>
+            <img src="../../assets/img/polls/christmas26/imgs/9.jpg" alt="An image representing the vehicle building question.">
+            <span class="report-stamp">SWQOLSUITE ISN'T CHEATING</span>
+        </article>
+    </section>
+    <section class="report-chapter chapter-green">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>BEST UPDATES</h2>
+            <p>Because of how few updates Stormworks had this year, there weren't as many options as I would've liked. But still, the community had its favorites. By far the most popular update this year was Microcontroller Node Layering, way back in January! Next were airburst rounds, fixes, security updates, and armor rework. Grading this one was a little tough, so we had a weighting system where, basically, if you voted for more good updates than poorly received updates, you got the point.</p>
+            <img src="../../assets/img/polls/christmas26/imgs/10.jpg" alt="An image representing the best updates of the year.">
+            <span class="report-stamp">NOT A LOT TO GO BY</span>
+        </article>
+    </section>
+    <section class="report-chapter chapter-red">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>MISSILE TOES</h2>
+            <p>Proportional Navigation, or PN, is probably the most common guidance law used in both real-world and Stormworks missile systems. This was almost a good question until I added the "Whatever the workshop creation I downloaded uses" option, which most people voted for, unfortunately. The correct answer was Real Proportional Navigation.</p>
+            <img src="../../assets/img/polls/christmas26/imgs/11.jpg" alt="An image representing the missile guidance question.">
+            <span class="report-stamp">I PREFER PP ANYWAY</span>
+        </article>
+    </section>
+    <section class="report-chapter chapter-blue">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>THE LUA QUESTION</h2>
+            <p>This was by far my favorite question. We <i>very</i> purposefully made it a short response question to force people to put down <i>something</i>. And boy oh boy did it work. As a refresher, here was the Lua code to find bugs in, a basic P controller:</p>
+            <img src="../../assets/img/polls/christmas26/imgs/12.jpg" alt="An image representing the Lua code question.">
+            <p>This Lua script had <i>two</i> bugs, not just one like the question's wording implied. One was a math error: the code had <span class="code">error = setpoint + actual</span> when it should have been <span class="code">error = setpoint - actual</span>. The other was a logic error: I defined a variable <span class="code">output = kp * error</span> which actually deletes the output table, making it impossible to use <span class="code">output.setNumber()</span>. The fix was to use any other name, such as <span class="code">result = kp * error</span>. You got a point for each error found, so up to two points possible. The corrected code would've looked something like this:</p>
+            <img src="../../assets/img/polls/christmas26/imgs/18.jpg" alt="An image representing the corrected Lua code.">
+            <p>59 people (36%) found just the math error, 23 people (14%) found just the logic error, and 14 people (8%) found both. 25 people (15%) tried, but found neither. And 73 people (44%), the remainder, didn't even try. Some of my favorite responses include (none of these got points):</p>
+            <ul>
+                <li>
+                    <p>Output or sumn (slowed + reverb)</p>
+                </li>
+                <li>
+                    <p>What does local mean</p>
+                </li>
+                <li>
+                    <p>Yeah fuck that 🤣 you gonna be on the naughty list for making me fix your code lmao</p>
+                </li>
+                <li>
+                    <p>uhh yo no hablo espanol</p>
+                </li>
+                <li>
+                    <p>sorry i dont use lua scripts their cheating.&lt;?xml version="1.0" encoding="UTF-8"?&gt; (This had an ENTIRE vehicle XML file that all the Super Naughty people get)</p>
+                </li>
+                <li>
+                    <p>Lua is cancer.</p>
+                </li>
+                <li>
+                    <p>🛌💤</p>
+                </li>
+                <li>
+                    <p>holy shit what are we, rich??? were using SPACES???? how about i put a whole radar periscope in those saved characters!</p>
+                </li>
+                <li>
+                    <p>fuck right off buddy</p>
+                </li>
+                <li>
+                    <p>-- Corrected by Claude (Anthropic's AI assistant)</p>
+                </li>
+            </ul>
+            <span class="report-stamp">ABSOLUTE VALUE</span>
+        </article>
+    </section>
+    <section class="report-chapter chapter-brown">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>FIRST IMPRESSIONS</h2>
+            <p>This question was all about telling people if the game was good or not. There's a common saying that the people who love a product most criticize it the hardest, and Stormworkers are known for criticizing the game pretty hard. Fortunately, the vast majority of people are still willing to say the game is worth buying. Specifically, 140 people (84%) said the game was worth buying, which was the correct answer. I wonder if the 23 people at the bottom voted for that because the physics suck or because career hasn't been updated in 6 years. Guess we'll never know.</p>
+            <img src="../../assets/img/polls/christmas26/imgs/13.jpg" alt="First Impressions">
+            <span class="report-stamp">THE GOOD ENDING</span>
+        </article>
+    </section>
+    <section class="report-chapter chapter-green">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>WHY, TO THE NORTH POLE, OF COURSE</h2>
+            <p>Stormworks attracts a lot of people with hyperfixations. One such hyperfixation is trains. And what Christmas movie has trains? <i>The Polar Express</i> (2004). This question was intended to catch the train enthusiasts among the players, as we thought most of them would answer what the locomotive really was, the Pere Marquette 1225, rather than just calling it "The Polar Express." I think we were right. 100 people (60%) got this correct, answering "The Polar Express."</p>
+            <img src="../../assets/img/polls/christmas26/imgs/14.jpg" alt="Polar Express">
+            <span class="report-stamp">THIS IS THE POLAR EXPRESS</span>
+        </article>
+    </section>
+    <h2 style="width: 100%; text-align: center;">Letter to Santy</h2>
+    <section class="report-chapter chapter-red">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>TALK TO DELTARS</h2>
+            <p>For the first of our four longer-response questions, we wanted to gather some feedback to send over to the devs of the game. And of course, some of these responses are some of the meanest things I've ever read. We knew there would be a mix of constructive criticism and outright insults, and we were not disappointed. In general, we gave a point if you weren't deliberately rude or offensive in your response.</p>
+            <p>Of 166 responses, I classified 83 (50%) as "Game criticism": general requests, complaints, suggestions, and dissatisfaction with various aspects of the game. 30 responses (18%) were "Mean": personal insults or hostile, aggressive, or disrespectful comments. 23 (14%) were "Nice," expressing gratitude, appreciation, encouragement, and thanks. The remaining 30 responses (18%) were memes, jokes, greetings, or other miscellaneous comments. After sifting through them, this is a gold mine of feedback for the developers, and I've already submitted a bunch to the feedback tracker.</p>
+            <p>There are also some common threads here, surprisingly. A lot of players are concerned that Anymaker is receiving too much attention and wish for Stormworks to get it instead. Responses like "We want Stormworks not zombies", "Please don't ditch us for Anymaker", "You gotta finish one cake before you start eating another", and "Sell it. Sell it to someone who can fix it." show that a lot of folks don't think the developers want to or are capable of working on Stormworks. In addition, many wanted Deltars to communicate more and acknowledge player feedback. Most interestingly, multiple people explicitly mentioned that the community treats the devs rather poorly, which is unfortunately very true and the primary reason the devs don't talk much anymore. Many more players wished for improvements to the physics engine, performance, multiplayer, and modding APIs, as well as more content.</p>
+            <p>Some responses are nice, like "Thanks for making this wonderful game, it has vastly improved my life," "Stormworks is by far the most intricate and enjoyable sandbox game I have played," and "Despite your game having issues, it has made my childhood and early adulthood memorable and shown me what I want to spend my life doing, so thank you."</p>
+            <br>
+            <p>People still love Stormworks. They love the concept, the freedom, the building systems, and the community they've built around it. But they're increasingly frustrated with the game's technical shortcomings, lack of developer communication, and what they perceive as Geometa prioritizing Anymaker over Stormworks. They don't exactly want another massive content update, but rather to still see the game that they've collectively invested millions of hours into matter to the people making it.</p>
+            <span class="report-stamp">I CRY EVERYTIME</span>
+        </article>
+    </section>
+    <section class="report-chapter chapter-blue">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>WORST FEATURES</h2>
+            <p>Plenty of features in the game have a reason to exist. But do all of them? We asked players what Stormworks feature they would remove. And uh, spoiler alert it's space. It's always space. It's space 17 (10%) times even. It's the punching bag of this game. We gave a point for anything funny or anything that wasn't an anti-response. Other trends include the radar noise, multiplayer issues, performance, the disaster sirens specifically (WHICH YOU CAN DELETE BY THE WAY), people who wanted entire game systems removed, like career or zombies, and of course the anti-responses from the Shitpost Department. Some of my favorites include:</p>
+            <ul>
+                <li>
+                    <p>Buoyancy</p>
+                </li>
+                <li>
+                    <p>THE STUPID FUCKING RADAR NOISE I HATE IT SO FUCKING MUCH JUST GET RID OF IT</p>
+                </li>
+                <li>
+                    <p>All fluids/gas changes made after October 2023</p>
+                </li>
+                <li>
+                    <p>grok, remove all bug, make no missed steak</p>
+                </li>
+                <li>
+                    <p>Whatever glitch white_noise uses for their mechs</p>
+                </li>
+                <li>
+                    <p>the play button</p>
+                </li>
+                <li>
+                    <p>blocks</p>
+                </li>
+                <li>
+                    <p>The ability for Camodo and his group to play the game</p>
+                </li>
+            </ul>
+            <span class="report-stamp">COULD BE BETTER</span>
+        </article>
+    </section>
+    <section class="report-chapter chapter-brown">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>GRIND YOUR GEARS</h2>
+            <p>Fortunately, players actually answered this one seriously. This is another traditional question we ask because it's interesting. This question tends to split into two groups: the vehicles people don't like building themselves, and the vehicles people don't like seeing others build. Historically, responses trend towards cope vehicles, aircraft, trucks, submarines, and trains. This year, the top trends include:</p>
+            <ul>
+                <li>
+                    <p>Cope vehicles with 25 (15%) votes</p>
+                </li>
+                <li>
+                    <p>Aircraft with 24 (14%) votes</p>
+                </li>
+                <li>
+                    <p>Trucks with 19 (11%) votes</p>
+                </li>
+                <li>
+                    <p>Submarines with 17 (10%) votes</p>
+                </li>
+                <li>
+                    <p>Trains with 14 (8%) votes</p>
+                </li>
+            </ul>
+            <p>Oops. Trends continue to be trends. Stats class strikes again. There's a strong war element here, with many questioning what a "legal" vehicle is. Some favorites include:</p>
+            <ul>
+                <li>
+                    <p>Those planes that can turn 180 degrees in 3 seconds at mach for some reason</p>
+                </li>
+                <li>
+                    <p>WEIGHT BLOCK SPAM 3RD PERSON SINGLE CREW MOUSE AIM TANKS</p>
+                </li>
+                <li>
+                    <p>anyone who makes a cope vehicle ... and then takes it to pvp claiming theyre 'just better'. its like saying 'bro lets play airsoft' and pulling out an m134'</p>
+                </li>
+                <li>
+                    <p>anything BUT the SentyTek 2026 Aita</p>
+                </li>
+                <li>
+                    <p>vehicles with poor transmission gearbox</p>
+                </li>
+                <li>
+                    <p>anything that uses high-res imported images on paint blocks as "textures"</p>
+                </li>
+            </ul>
+            <span class="report-stamp">SOME ARE BETTER THAN OTHERS</span>
+        </article>
+    </section>
+    <section class="report-chapter chapter-green">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>SELF ASSESSMENT</h2>
+            <p>Our last traditional question asks players if they consider themselves good or bad. The first year we did this, the correct response was to say no. But since most got it wrong, we've changed it so the correct answer is to say yes. There really isn't much to say here.</p>
+            <img src="../../assets/img/polls/christmas26/imgs/15.jpg" alt="Self Assessment Image">
+            <span class="report-stamp">SEND TO THE WORKSHOP</span>
+        </article>
+    </section>
+    <section class="report-chapter chapter-red">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>ARTIFICIAL INTELLIGENCE</h2>
+            <p>AI is bigger than ever, for better or for worse. It's gotten far more capable and integrated itself into every piece of software we use daily. It's gotten far better at Stormworks Lua than the first time I asked about AI in 2024's quiz. AI bots were mentioned 15 times in responses, far more than ever before. I decided as the very last question to throw people off by asking if this very quiz was AI-generated.</p>
+            <img src="../../assets/img/polls/christmas26/imgs/16.jpg" alt="Artificial Intelligence Image">
+            <p>What was going through the heads of the 25 people who said yes when they answered that?</p>
+            <span class="report-stamp">SEND TO THE WORKSHOP</span>
+        </article>
+    </section>
+    <section class="report-chapter chapter-blue">
+        <article class="report-paper">
+            <span class="paper-header">North Pole Archives</span>
+            <h2>CHRISTMAS CHEER</h2>
+            <p>Last but certainly not least: what do you want for Christmas? We ask this every year because why wouldn't we during our beloved Christmas Poll? Once again, there are several recurring themes in the data. Physics and performance overhauls, multithreading, a multiplayer rework, more blocks for all kinds of vehicles, better modding, and various fixes are all common requests from the community. A deeply concerning number of people want motivation, or antidepressants, or good health, or peace. Money, material goods like pizza, a frying pan, a plush fox, or diesel, and cuddles are all brought up. It's a good reminder that the people taking this poll are actual people like you and me, with their own desires and struggles, not just screens fighting over XML editing. Some special responses deserve some special recognition.</p>
+            <table class="christmas-wishes" aria-label="Christmas wishes and responses">
+                <tbody>
+                    <tr>
+                        <td>a new geometa CEO</td>
+                        <td>Subtle.</td>
+                    </tr>
+                    <tr>
+                        <td>25 liters of copium</td>
+                        <td>At least you're self-aware</td>
+                    </tr>
+                    <tr>
+                        <td>GTA 6 on a 3x5 monitor make no mistakes</td>
+                        <td>I tried it and my game crashed</td>
+                    </tr>
+                    <tr>
+                        <td>A million dollars, or a hookup with Jensen Huang</td>
+                        <td>The negotiator</td>
+                    </tr>
+                    <tr>
+                        <td>A goth chick who can crush my skull with her thighs</td>
+                        <td>We have left the workshop</td>
+                    </tr>
+                    <tr>
+                        <td>One blood ocean</td>
+                        <td>That is a concerning quantity</td>
+                    </tr>
+                    <tr>
+                        <td>estrogen......</td>
+                        <td>Agreeable</td>
+                    </tr>
+                    <tr>
+                        <td>p-5 missile under tree maybe in stocking if it fits no mistake</td>
+                        <td>NORAD might not like that</td>
+                    </tr>
+                    <tr>
+                        <td>Sony Alpha 7R VI + 24-105mm f4 G OSS + 100-400mm f5,6-8 OSS</td>
+                        <td>Moneybags</td>
+                    </tr>
+                    <tr>
+                        <td>You to play Ace Combat 8</td>
+                        <td>Why that specifically</td>
+                    </tr>
+                </tbody>
+            </table>
+            <br>
+            <p>Send your best wishes to Santy's Workshop, it may blow up trying to make all of these.</p>
+            <p>But I'd like to give special recognition to the single best response we had all year.</p>
+            <img src="../../assets/img/polls/christmas26/imgs/17.jpg" alt="Best Response">
+            <p>Thank you, TLP Tater, for knocking it out of the park with this one. Love you too. Enjoy a self-portrait for your kindness.</p>
+            <span class="report-stamp">SEND TO THE WORKSHOP</span>
+        </article>
+    </section>
+</div>
+
+<div class="pageNoBg" style="width: 50%; margin: 0 auto;">
+    <div style="height:20vh;"></div>
+    <div style="text-align: center;">
+        <h1>What about presents???</h1>
+    </div>
+    <p>Don't you worry your little head, Santy's Workshop has got you covered with presents for everyone.</p>
+    <p>We're giving away 6 unique presents this year, ranging from the Anymaker logo to a mobster car. Find out what you got on the personalized results page below.</p>
+    <div class="centered">
+        <h2>Take a look at your results</h2>
+        <div class="buttonBox" style="margin: 0 auto;">
+            <button onclick="userRedirect('../c26personalized')">
+                <h2>Let's go</h2>
+            </button>
+        </div>
+    </div>
+    <div style="height:40vh;"></div>
+</div>
+
+<div id="imageModal" class="modal">
+    <span class="modal-close">&times;</span>
+    <img class="modal-content" id="modalImage">
 </div>
 
 <script src="../js/buttonhandler.js"></script>
 <script src="../js/modalhandler.js"></script>
+<script src="../js/testimonial-carousel.js"></script>
