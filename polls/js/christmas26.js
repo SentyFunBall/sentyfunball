@@ -216,10 +216,9 @@ async function downloadGift() {
         if(response.status != 200) {
             showError(`${response.status} - ${response.statusText}`);
         } else {
+            const xmlName = document.getElementById("present-gift").textContent;
             const blob = await response.blob();
             const url = URL.createObjectURL(blob);
-
-            let xmlName = document.getElementById("result22").innerHTML;
 
             const link = document.createElement("a");
             link.href = url;
